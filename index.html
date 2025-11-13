@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Surat Kecil Untuk Mia 💌</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Font tulisan tangan -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- blur background saat kertas muncul -->
+    <div class="page-blur" id="pageBlur"></div>
+
+    <!-- tombol musik -->
+    <button class="music-toggle" id="musicToggle">
+        <span class="music-note">♪</span>
+        <span class="music-text">BGM: Off</span>
+    </button>
+
+    <main class="fullscreen">
+        <header class="header">
+            <div class="tagline">
+                <div class="tag-dot"></div>
+                UTS support untuk Mia lagi aktif 💪
+            </div>
+
+            <h1>
+                Surat Kecil Untuk
+                <span class="mia-name" id="miaEasterEgg">Mia</span>
+            </h1>
+            <p class="subtitle">
+                Dari aku, untuk kamu yang lagi sibuk UTS. Buka amplopnya pelan-pelan ya, sayang.
+                Ada sedikit semangat yang sengaja aku titipkan buat Mia. 💌
+            </p>
+
+            <!-- Mode Mia (status waktu) -->
+            <div class="mia-status" id="miaStatus"></div>
+        </header>
+
+        <!-- Amplop -->
+        <div class="envelope-wrapper">
+            <div class="envelope" id="envelope">
+                <div class="envelope-body"></div>
+                <div class="envelope-flap"></div>
+                <div class="seal" id="seal">♥</div>
+            </div>
+        </div>
+
+        <p class="envelope-label">
+            <span>⬆</span>
+            klik segelnya untuk membuka surat
+        </p>
+
+        <!-- Kertas HVS + glow -->
+        <div class="letter-shell">
+            <article class="letter" id="letter">
+                <header class="letter-header">
+                    <div class="letter-title">
+                        ✉️ Untuk Mia yang lagi UTS
+                    </div>
+                </header>
+
+                <div class="letter-body" id="letterBody"></div>
+                <div class="letter-sign" id="letterSign"></div>
+            </article>
+        </div>
+
+        <!-- Tombol -->
+        <div class="actions">
+            <div class="charm-text" id="charmText">
+                Kalau Mia butuh bonus semangat ekstra, klik “Charm keberuntungan” ya, sayang. 🍀
+            </div>
+
+            <div class="actions-buttons">
+                <button class="btn-main" id="charmBtn">✨ Charm keberuntungan</button>
+                <button class="btn-ghost" id="handToggle">✍️ Mode tulisan tangan</button>
+                <button class="btn-ghost" id="moreLoveBtn">💖 Butuh semangat lagi</button>
+            </div>
+        </div>
+
+        <!-- Toast -->
+        <div class="toast" id="toast">
+            <span id="toastText"></span>
+        </div>
+    </main>
+
+    <!-- BGM (isi dengan multo.mp3 yang kamu punya) -->
+    <audio id="bgm" src="multo.mp3" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
